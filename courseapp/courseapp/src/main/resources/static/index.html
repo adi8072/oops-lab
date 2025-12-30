@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Course Management System</h1>
+
+<div class="form-container">
+    <input type="hidden" id="courseId">
+
+    <input type="text" id="courseCode" placeholder="Course Code">
+    <input type="text" id="courseName" placeholder="Course Name">
+
+    <button onclick="addCourse()">Add Course</button>
+    <button onclick="updateCourse()">Update Course</button>
+</div>
+
+<h2>All Courses</h2>
+
+<table>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Course Code</th>
+        <th>Course Name</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+
+    <tbody id="courseTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
